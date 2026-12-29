@@ -1,0 +1,65 @@
+name: Bug
+description: Something is broken
+labels: ["type: bug"]
+body:
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: What is wrong, what you expected instead, and what it breaks for the user.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: The shortest path to the problem, with the data needed. Use made-up data, never a real person's records.
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Environment
+      description: Where it was seen.
+      options:
+        - development
+        - beta
+        - production
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version and device
+      description: The build or commit, the device and the OS version; for the website, the browser and the page.
+      placeholder: 0.2.0-rc.1, Pixel 9 Pro, Android 15
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: What the fix changes. Say what is out of scope if it is not obvious.
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Observable outcomes someone else can check, as checkboxes.
+      value: |
+        - [ ] The steps above give the expected result
+        - [ ] A test fails before the fix and passes after it
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: What blocks this and what it unblocks. Also add real blockers as "blocked by" links.
+      value: None
+  - type: textarea
+    id: links
+    attributes:
+      label: Links
+      description: Logs without personal data, screenshots, the issue or pull request that caused it, if known.
